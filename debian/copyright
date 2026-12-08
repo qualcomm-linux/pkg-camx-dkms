@@ -1,4 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Disclaimer:
+ These drivers are GPL but only useful with a proprietary userspace;
+ this matches contrib nicely.
 
 Files: *
 Copyright: Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries. 

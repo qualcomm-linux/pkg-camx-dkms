@@ -8,7 +8,7 @@ Build-Depends:
  debhelper-compat (= 13),
  dh-sequence-dkms,
  cpio,
-Standards-Version: 4.7.2
+Standards-Version: 4.7.4
 Testsuite: autopkgtest-pkg-dkms
 Homepage: https://github.com/qualcomm-linux/camera-driver
 Vcs-Browser: https://github.com/qualcomm-linux/pkg-camx-dkms
