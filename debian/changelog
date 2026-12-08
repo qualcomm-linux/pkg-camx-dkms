@@ -1,4 +1,4 @@
-camx-dkms (1.0.13-0qli1~) UNRELEASED; urgency=medium
+camx-dkms (1.0.13-0qli1) forky; urgency=medium
 
   [ GitHub Service Bot ]
   * New upstream release
@@ -7,7 +7,7 @@ camx-dkms (1.0.13-0qli1~) UNRELEASED; urgency=medium
   * d/copyright: add disclaimer for contrib
   * bump Standards-Version to 4.7.4 (no changes needed)
 
- -- Agathe Porte <agathe.porte@oss.qualcomm.com>  Tue, 08 Dec 2026 14:08:10 +0000
+ -- Debusine Action Bot <noreply@bot.invalid>  Tue, 08 Dec 2026 14:15:39 +0000
 
 camx-dkms (1.0.9-0qli1) forky; urgency=medium
 
